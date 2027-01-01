@@ -1,0 +1,10 @@
+{
+  "name": "מזהה המוצרים - האם ה-AI ינצח?",
+  "description": "משחק שבו אתם מצלמים מוצר והבינה המלאכותית מנסה לנחש מהו. אם היא מצליחה - היא מנצחת!",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
